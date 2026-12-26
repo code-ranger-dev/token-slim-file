@@ -60,3 +60,7 @@ Measured: 8,484 -> 6,255 tokens, 26.27% reduction, 100.0% key-information retent
 - **Contract protection**: Source files are read-only, output is saved as a separate copy, visual and text tokens are accounted separately, and scanned pages are never invented as text.
 - **Closure completeness**: Scanned pages get OCR first, oversized files are split under platform limits so only matching sections are sent, and follow-up turns carry only the index and deltas.
 
+## Next Steps
+
+For multiple materials in one pass with automatic method routing, use Token Slim Router.
+For picking a more economical model, use the model selection and model advisor skills from the same family.
