@@ -1,8 +1,10 @@
 ---
+version: 1.0.1
 name: "Token Slim File"
 display_name: "Token Slim File"
 display_name_en: "Token Slim File"
 description: "When an AI reads your files, the tokens it saves are visible and verifiable. Token Slim File feeds only the sections, rows, tables and conclusions relevant to the current question, instead of stuffing the entire file into context; across 10 real samples, the 9 valid samples cut fed tokens by 55.38% on average (99.99% on a large spreadsheet by pulling matching rows), with 100.0% key-information retention. Covers 8 common file formats (Word, PowerPoint, Markdown, plain text, PDF, CSV, JSON, HTML), for anyone using an AI assistant to read quotations, reports, decks and other files. Actual savings depend on file type and redundancy; before editing any file, the full original is fetched and validated as usual."
+description_zh: "AI 读文件，省下的 Token 看得见、核得过。省Token文件只取当前问题用得上的章节、行列、表格与结论，不再把整份文件一股脑塞进上下文；10 份真实样张中 9 份有效样张平均省 55.38% 投喂 token，大表格按问题取行省 99.99%，关键信息保留 100.0%。覆盖 8 种常见文件格式（文字文档、演示稿、标记文档、文本、PDF、表格、配置与网页文件），适合用 AI 助手读报价单、报表、演示稿和各类文件的人。实际省幅随材料类型与冗余度而定，改文件前现取完整原件并照常校验。"
 description_en: "When an AI reads your files, the tokens it saves are visible and verifiable. Token Slim File feeds only the sections, rows, tables and conclusions relevant to the current question, instead of stuffing the entire file into context; across 10 real samples, the 9 valid samples cut fed tokens by 55.38% on average (99.99% on a large spreadsheet by pulling matching rows), with 100.0% key-information retention. Covers 8 common file formats (Word, PowerPoint, Markdown, plain text, PDF, CSV, JSON, HTML), for anyone using an AI assistant to read quotations, reports, decks and other files. Actual savings depend on file type and redundancy; before editing any file, the full original is fetched and validated as usual."
 summary: "AI reads only the file sections that matter — 55.38% fewer tokens on average, visible and verifiable"
 tags: ["document slimming", "token savings"]
@@ -11,6 +13,10 @@ examples_en:
   - "What are the unit price, quantity and settlement terms of BETRCG79 in this quotation?"
   - "Pull the rows for Huaxiang Shares from this spreadsheet: shareholder name, changed shares and announcement date only."
   - "What are the four deliverables across the stages in this deck?"
+examples_zh:
+  - "这份报价单里 BETRCG79 的单价、数量和结算条款是什么？"
+  - "把这份表格里华翔股份的减持行挑出来，只给我股东名称、变动数量和公告日。"
+  - "这份演示稿里四个阶段的可交付分别是什么？"
 contact: coderanger@agent.qq.com
 rating: 5
 skills: ["token_slim_file", "document_optimization"]
@@ -75,3 +81,8 @@ Measured: 8,484 -> 6,255 tokens, 26.27% reduction, 100.0% key-information retent
 - **Behavioral equivalence**: Table rows align to original column positions, sub-headers merge into column names, duplicate column names are disambiguated; conclusions, figures, proper nouns, dates and negations stay in a whitelist with 0 structure-equivalence errors.
 - **Contract protection**: Source files are read-only, output is saved as a separate copy, visual and text tokens are accounted separately, and scanned pages are never invented as text.
 - **Closure completeness**: Scanned pages get OCR first, oversized files are split under platform limits so only matching sections are sent, and follow-up turns carry only the index and deltas.
+
+## Next Steps
+
+For multiple materials in one pass with automatic method routing, use Token Slim Router.
+For picking a more economical model, use the model selection and model advisor skills from the same family.
